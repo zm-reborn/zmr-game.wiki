@@ -38,7 +38,7 @@ Essentially a copy of CHL2MPPlayer with our stuff put on top.
 SetEntProp( zombie, "m_iSelectorIndex", 0 );
 
 // Set client's flashlight battery to full and max out resources.
-SetEntPropFloat( client, "m_flFlashlightBattery", 100.0f );
+SetEntPropFloat( client, "m_flFlashlightBattery", 100.0 );
 SetEntProp( client, "m_nResources", 5000 );
 
 // Set ZM's zombie pop to 0.
