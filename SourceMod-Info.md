@@ -30,3 +30,19 @@ Essentially a copy of CHL2MPPlayer with our stuff put on top.
 # Other info
 
 - To get player's participation (Prefer ZM, Human only, etc.) get it through userinfo as **zm_cl_participation**-convar
+
+# SourcePawn Usage
+
+```SourcePawn
+// Set so that nobody has the zombie selected
+SetEntProp( zombie, "m_iSelectorIndex", 0 );
+
+// Set client's flashlight battery to full and max out resources.
+SetEntPropFloat( client, "m_flFlashlightBattery", 100.0f );
+SetEntProp( client, "m_nResources", 5000 );
+
+// Set ZM's zombie pop to 0.
+GameRules_SetProp( "m_nZombiePop", 0 );
+// Set number of rounds (shown on the scoreboard) to 0
+GameRules_SetProp( "m_nRounds", 0 );
+```
